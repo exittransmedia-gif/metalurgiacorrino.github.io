@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solicitar Presupuesto — Metalúrgica Corrino</title>
+  <meta name="description" content="Solicita una cotización a precio cerrado a Metalúrgica Corrino. Envíanos los detalles de tu proyecto y te responderemos en un plazo de 10 días hábiles.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2314181d'/%3E%3Cpath d='M16 32 L32 16 L48 32 L40 32 L40 48 L24 48 L24 32 Z' fill='%23e81a1d'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <p class="topbar-item">Respuesta a emergencias 24/7</p>
+      <p class="topbar-item topbar-mid">Certificación ISO 9001:2024 &bull; API Q1</p>
+      <p class="topbar-item topbar-end">
+        <a href="tel:+541148927327">+54 (11) 4892-7327</a>
+        <a href="mailto:operaciones@metalurgicacorrino.com">operaciones@metalurgicacorrino.com</a>
+      </p>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">Metalúrgica<span>Corrino</span></span>
+      </a>
+      <button class="nav-toggle" aria-label="Alternar menú" aria-expanded="false" aria-controls="site-nav">&#9776;</button>
+      <nav class="nav-links" id="site-nav" aria-label="Principal">
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="about.html" class="nav-link">Nosotros</a>
+        <a href="service.html" class="nav-link">Servicios</a>
+        <a href="project.html" class="nav-link">Proyectos</a>
+        <a href="team.html" class="nav-link">Equipo</a>
+        <a href="testimonial.html" class="nav-link">Testimonios</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contact.html" class="nav-link">Contacto</a>
+        <a href="quote.html" class="nav-cta">Solicitar Presupuesto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-banner">
+      <div class="container">
+        <p class="eyebrow">Solicitar Presupuesto</p>
+        <h1>Cuéntanos qué <em>necesitas construir.</em></h1>
+        <p>Planos, especificaciones técnicas o una descripción general: evaluaremos el trabajo y te responderemos con una propuesta a precio fijo en menos de 10 días hábiles.</p>
+        <p class="crumb"><a href="index.html">Inicio</a> › Solicitar Presupuesto</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="form-card reveal">
+            <h3>Detalles del proyecto</h3>
+            <form data-form novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="q-name">Nombre completo</label>
+                  <input id="q-name" type="text" name="name" placeholder="Tu nombre" required>
+                </div>
+                <div class="form-field">
+                  <label for="q-company">Empresa</label>
+                  <input id="q-company" type="text" name="company" placeholder="Nombre de la empresa" required>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="q-email">Correo electrónico</label>
+                  <input id="q-email" type="email" name="email" placeholder="tu@empresa.com" required>
+                </div>
+                <div class="form-field">
+                  <label for="q-phone">Teléfono</label>
+                  <input id="q-phone" type="tel" name="phone" placeholder="+54 11 4567-8900" required>
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="q-type">Tipo de proyecto</label>
+                <select id="q-type" name="type" required>
+                  <option value="">Selecciona una categoría...</option>
+                  <option value="structural">Fabricación estructural</option>
+                  <option value="refinery">Refinería y petróleo</option>
+                  <option value="pipeline">Oleoductos y procesos</option>
+                  <option value="automation">Automatización industrial</option>
+                  <option value="field">Servicios en campo</option>
+                  <option value="engineering">Ingeniería y diseño</option>
+                  <option value="other">Otro</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="q-budget">Presupuesto estimado</label>
+                <select id="q-budget" name="budget">
+                  <option value="">Selecciona un rango...</option>
+                  <option value="under50k">Menos de USD 50.000</option>
+                  <option value="50k-250k">USD 50.000 – USD 250.000</option>
+                  <option value="250k-1m">USD 250.000 – USD 1.000.000</option>
+                  <option value="over1m">Más de USD 1.000.000</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="q-timeline">Plazo requerido</label>
+                <select id="q-timeline" name="timeline">
+                  <option value="">Selecciona un período...</option>
+                  <option value="urgent">Urgente (menos de 4 semanas)</option>
+                  <option value="standard">Estándar (1 a 3 meses)</option>
+                  <option value="long">Largo plazo (más de 3 meses)</option>
+                  <option value="tbd">A definir</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="q-desc">Descripción del proyecto</label>
+                <textarea id="q-desc" name="description" rows="6" placeholder="Describe el alcance, materiales, dimensiones y cualquier requisito especial..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Enviar para cotización</button>
+              <p class="form-msg form-ok">Gracias — revisaremos la información técnica y te enviaremos una propuesta formal en 10 días hábiles.</p>
+              <p class="form-msg form-err">Por favor, completa todos los campos requeridos.</p>
+            </form>
+          </div>
+          <div class="info-list reveal">
+            <div class="info-ico">📋</div>
+            <h3>Cómo procedemos</h3>
+            <p>1. Revisamos tu pliego técnico en un plazo máximo de 2 días hábiles</p>
+            <p>2. Nuestro equipo de ingeniería elabora la estimación de costos</p>
+            <p>3. Recibes una propuesta detallada a precio cerrado dentro de los 10 días</p>
+            <p>4. Al aprobarse, iniciamos la planificación: sin desvíos ni costos ocultos</p>
+            <div class="info-ico">📞</div>
+            <h3>¿Necesitas una respuesta urgente?</h3>
+            <p>Llama directamente a nuestro equipo técnico al <a href="tel:+541148927327"><strong>+54 (11) 4892-7327</strong></a> o escribe a <strong>cotizaciones@metalurgicacorrino.com</strong> para presupuestos inmediatos en servicios de emergencia.</p>
+            <div class="info-ico">🔒</div>
+            <h3>Confidencialidad</h3>
+            <p>Todos los planos, especificaciones y datos del proyecto se resguardan bajo estricto acuerdo de confidencialidad (NDA). Podemos suscribir el modelo de tu compañía antes de recibir la información.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container cta-inner reveal">
+        <p class="eyebrow">Iniciar un proyecto</p>
+        <h2 class="cta-title">Envíanos tu pliego técnico. <em>Cotizamos en dos semanas.</em></h2>
+        <p class="cta-sub">Sube tus planos o describe los requerimientos de la obra. Analizaremos los datos y te enviaremos una propuesta a precio fijo: sin sorpresas ni sobrecostos.</p>
+        <div class="cta-actions">
+          <a href="quote.html" class="btn btn-primary">Solicitar presupuesto</a>
+          <a href="contact.html" class="btn btn-ghost-dark">Hablar con un ingeniero</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="brand footer-brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text">Metalúrgica<span>Corrino</span></span>
+        </a>
+        <p>Fabricación pesada, ingeniería para refinerías y automatización industrial — sirviendo a Vaca Muerta, el Polo Petroquímico de Bahía Blanca y el Litoral industrial desde 1990.</p>
+        <div class="footer-social">
+          <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">LI</a>
+          <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube">YT</a>
+          <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter">X</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h3>Servicios</h3>
+        <ul class="footer-links">
+          <li><a href="service.html">Fabricación estructural</a></li>
+          <li><a href="service.html">Refinería y petróleo</a></li>
+          <li><a href="service.html">Oleoductos y procesos</a></li>
+          <li><a href="service.html">Automatización industrial</a></li>
+          <li><a href="service.html">Servicios en campo</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Empresa</h3>
+        <ul class="footer-links">
+          <li><a href="about.html">Nosotros</a></li>
+          <li><a href="project.html">Proyectos</a></li>
+          <li><a href="team.html">Nuestro equipo</a></li>
+          <li><a href="blog.html">Notas técnicas</a></li>
+          <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contacto</h3>
+        <ul class="footer-links footer-contact">
+          <li>Av. Industrial 1400, Campana, Prov. de Buenos Aires (B2804)</li>
+          <li><a href="tel:+541148927327">+54 (11) 4892-7327</a></li>
+          <li><a href="mailto:operaciones@metalurgicacorrino.com">operaciones@metalurgicacorrino.com</a></li>
+        </ul>
+        <form class="newsletter" data-form novalidate>
+          <label for="nl-email" class="sr-only">Correo electrónico para novedades de proyectos</label>
+          <input id="nl-email" type="email" name="email" placeholder="Recibir actualizaciones" required>
+          <button type="submit" class="btn btn-primary btn-sm">Suscribirse</button>
+          <p class="form-msg form-ok">¡Listo! Recibirás nuestro resumen trimestral, sin spam.</p>
+          <p class="form-msg form-err">Por favor, ingresa un correo electrónico válido.</p>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© <span data-year>2026</span> Metalúrgica Corrino S.A. Todos los derechos reservados.</p>
+        <p>ISO 9001:2024 &bull; API Q1 &bull; ASME Section VIII</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Volver arriba">&#8593;</button>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
